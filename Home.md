@@ -1,0 +1,1 @@
++ now uses jest (searchbox-io/Jest)
